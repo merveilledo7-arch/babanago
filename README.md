@@ -56,3 +56,9 @@ Identifiants par défaut :
 
 Ouvrez ensuite `http://localhost:5173/admin-login`. Cette page est réservée aux administrateurs.
 # babanago
+
+## Auteure
+
+**Merveille Lagrâce**
+
+Projet de plateforme web de covoiturage local au Cameroun, réalisé par Merveille Lagrâce.
